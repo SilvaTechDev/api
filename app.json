@@ -1,0 +1,32 @@
+{
+  "name": "Silva API",
+  "description": "Comprehensive REST API with 108+ endpoints across 23 categories",
+  "stack": "heroku-22",
+  "env": {
+    "DATABASE_URL": {
+      "description": "PostgreSQL database connection URL",
+      "required": true
+    },
+    "NODE_ENV": {
+      "value": "production"
+    },
+    "NPM_CONFIG_PRODUCTION": {
+      "description": "Must be false so devDependencies are available during build",
+      "value": "false"
+    }
+  },
+  "addons": [
+    "heroku-postgresql:essential-0"
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}

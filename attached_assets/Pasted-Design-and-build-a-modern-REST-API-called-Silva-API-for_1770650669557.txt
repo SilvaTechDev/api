@@ -1,0 +1,118 @@
+Design and build a modern REST API called “Silva API” for media utilities and social media downloading. The API must be fast, lightweight, and structured for production use.
+
+Core Requirements
+
+The API should include endpoints for:
+
+YouTube Services
+
+YouTube search (return title, duration, thumbnail, author, and video URL)
+
+YouTube audio download (MP3)
+
+YouTube video download (MP4, selectable quality)
+
+Social Media Downloaders
+
+Instagram video, reels, and image download
+
+Facebook video download
+
+X (Twitter) video download
+
+TikTok video download (with and without watermark if available)
+
+CapCut template or video download if publicly accessible
+
+Additional Useful Utilities
+Include other helpful endpoints such as:
+
+URL metadata preview (title, description, thumbnail)
+
+Image to base64 converter
+
+File size checker from URL
+
+Short URL generator
+
+Server status endpoint (/status)
+
+API info endpoint (/about)
+
+System Constraints
+
+No login required
+
+No API key required
+
+Public endpoints
+
+Rate limiting implemented to prevent abuse
+
+Proper error handling and clear JSON responses
+
+Clean and consistent response structure
+
+Technical Expectations
+
+Use Node.js with Express (or Fastify for performance)
+
+Modular folder structure
+
+Controller-based routing
+
+Middleware for logging and rate limiting
+
+Use modern JavaScript (ES modules)
+
+Environment variables for configuration
+
+Docker-ready
+
+Deployment-ready for VPS or cloud platforms
+
+Response Format Example
+All responses should follow this structure:
+
+{
+  "status": true,
+  "creator": "Silva Tech",
+  "result": {}
+}
+
+
+Folder Structure
+Design a professional structure such as:
+
+/silva-api
+ ├── routes
+ ├── controllers
+ ├── services
+ ├── middleware
+ ├── utils
+ ├── config
+ ├── app.js
+ └── package.json
+
+
+Frontend (Optional but Recommended)
+Create a simple modern web interface:
+
+Dark theme
+
+Endpoint testing panel
+
+Documentation page
+
+Mobile responsive
+
+Documentation
+Generate clear documentation:
+
+Endpoint list
+
+Parameters
+
+Example responses
+
+Error codes
